@@ -398,5 +398,13 @@
  "moov:ADEG4958": {
   "precio": 54999,
   "fecha": "2026-11-25"
+ },
+ "pigmento:2406": {
+  "precio": 21000,
+  "fecha": "2026-11-29"
+ },
+ "pigmento:26391": {
+  "precio": 31950,
+  "fecha": "2026-11-29"
  }
 }

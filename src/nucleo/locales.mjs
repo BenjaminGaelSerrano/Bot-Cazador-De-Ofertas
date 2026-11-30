@@ -21,7 +21,7 @@ const TIPOS = [
   ['short', /\b(shorts?|bermudas?|mallas?)\b/],
   ['camisa', /\bcamisas?\b/],
   ['chomba', /\b(chombas?|polos?)\b/],
-  ['musculosa', /\bmusculosas?\b/],
+  ['musculosa', /\b(musculosas?|muscu)\b/], // Paesano abrevia "MUSCU"
   ['remera', /\b(remeras?|t-?shirts?|tees?|camisetas?)\b/],
   ['gorra', /\b(gorras?|caps?|pilusos?|gorros?)\b/],
 ];

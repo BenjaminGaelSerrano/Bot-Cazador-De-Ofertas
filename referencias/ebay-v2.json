@@ -3788,8 +3788,10 @@
   "visto": "2026-11-15"
  },
  "cod:JS5043": {
-  "cota": 48.54304207119741,
-  "visto": "2026-11-09"
+  "sin": 1,
+  "porVentas": 1,
+  "nValidas": 1,
+  "visto": "2026-12-02"
  },
  "cod:395205-68": {
   "sin": 1,
@@ -12382,7 +12384,7 @@
  "cod:JS2048": {
   "sin": 1,
   "porVentas": 1,
-  "visto": "2026-11-05"
+  "visto": "2026-12-02"
  },
  "cod:312011-07": {
   "sin": 1,
@@ -18557,7 +18559,7 @@
  "cod:KD4873": {
   "sin": 1,
   "porVentas": 1,
-  "visto": "2026-11-22"
+  "visto": "2026-12-02"
  },
  "cod:KF1062": {
   "sin": 1,
@@ -38887,6 +38889,156 @@
   "usd": 91.39,
   "n": 13,
   "url": "https://www.ebay.com/itm/178432906334?hash=item298b6e145e:g:j5YAAeSwoxhqimYO&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7mPJGaOEfyAuZCTUAJVT8LoJzcLOsQ9dJRczChErXuZlg2LQKyK5nKJxVg0NSpPtoDCe%2FGGCM3SVB8bZieQpWbtmz1f%2F4cHYedx3A%2BEfb%2FDRispWYvh%2Fgg3An%2FAnPn%2FpMWptmfJUYC8%2BDdw2XJBY2gnKOd7WHxiuRPXDDljJa5vnyl%2F9OJkZuxAiLwPz8gs165ZaNk2DjqwQCdWoa%2B6XRsnF2SiufifFtUGsoe%2FCrhFDqn3r%2BsYSQ3s9PxAvFCi9jmE2pzOV3aSN2xevDnxYng6",
+  "visto": "2026-12-02"
+ },
+ "cod:HF1233-103": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-02"
+ },
+ "cod:405451-03": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-02"
+ },
+ "cod:FB1362-001": {
+  "cota": 36.14397590361446,
+  "visto": "2026-12-02"
+ },
+ "cod:JQ6071": {
+  "sin": 1,
+  "porVentas": 1,
+  "nValidas": 1,
+  "visto": "2026-12-02"
+ },
+ "cod:JQ8660": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-02"
+ },
+ "cod:JQ9691": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-02"
+ },
+ "cod:JS3808": {
+  "cota": 21.083734939759037,
+  "visto": "2026-12-02"
+ },
+ "cod:JS3175": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-02"
+ },
+ "cod:HQ2938-800": {
+  "cota": 54.216265060240964,
+  "visto": "2026-12-02"
+ },
+ "cod:FN7304-100": {
+  "cota": 42.168072289156626,
+  "visto": "2026-12-02"
+ },
+ "cod:JR3554": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-02"
+ },
+ "cod:JR1071": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-02"
+ },
+ "cod:JR3516": {
+  "sin": 1,
+  "porVentas": 1,
+  "nValidas": 1,
+  "visto": "2026-12-02"
+ },
+ "cod:KJ1365": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-02"
+ },
+ "cod:JR3419": {
+  "cota": 95.99,
+  "visto": "2026-12-02"
+ },
+ "cod:CW4554-101": {
+  "cota": 57.22831325301205,
+  "visto": "2026-12-02"
+ },
+ "cod:432997-107": {
+  "cota": 48.1921686746988,
+  "visto": "2026-12-02"
+ },
+ "cod:KJ1363": {
+  "sin": 1,
+  "porVentas": 1,
+  "nValidas": 1,
+  "visto": "2026-12-02"
+ },
+ "cod:JQ8222": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-02"
+ },
+ "cod:JR3101": {
+  "cota": 39.19,
+  "visto": "2026-12-02"
+ },
+ "cod:JQ8264": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-02"
+ },
+ "cod:JS3171": {
+  "sin": 1,
+  "porVentas": 1,
+  "nValidas": 2,
+  "visto": "2026-12-02"
+ },
+ "cod:IF2628-600": {
+  "sin": 1,
+  "porVentas": 1,
+  "nValidas": 1,
+  "visto": "2026-12-02"
+ },
+ "cod:HQ2592-009": {
+  "cota": 150,
+  "visto": "2026-12-02"
+ },
+ "cod:HV8154-604": {
+  "usd": 181,
+  "n": 1,
+  "ventas": 2,
+  "url": "https://www.ebay.com/itm/205687703208?_skw=nike+HV8154-604&hash=item2fe3f146a8:g:5WQAAeSwc5hq~44a",
+  "usdVendido": 207,
+  "usdPublicado": 181,
+  "topePub": 0.25,
+  "nValidas": 17,
+  "cota": 181,
+  "visto": "2026-12-02"
+ },
+ "cod:IF2621-001": {
+  "cota": 89.99,
+  "visto": "2026-12-02"
+ },
+ "cod:HM6803-402": {
+  "cota": 138.55361445783132,
+  "visto": "2026-12-02"
+ },
+ "ean:3616301976141": {
+  "usd": 86.88,
+  "n": 12,
+  "url": "https://www.ebay.com/itm/177122088478?hash=item293d4c961e:g:W5cAAOSwddxnYjOC",
+  "visto": "2026-12-02"
+ },
+ "ean:3616301976110": {
+  "sin": 1,
+  "visto": "2026-12-02"
+ },
+ "ean:3614229382112": {
+  "sin": 1,
   "visto": "2026-12-02"
  }
 }

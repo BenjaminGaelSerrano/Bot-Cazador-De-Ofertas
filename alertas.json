@@ -378,5 +378,9 @@
  "grid:55617": {
   "precio": 159999,
   "fecha": "2026-12-02"
+ },
+ "stockcenter:ADJH7235": {
+  "precio": 34999,
+  "fecha": "2026-12-02"
  }
 }

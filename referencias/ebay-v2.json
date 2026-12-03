@@ -14094,8 +14094,8 @@
   "visto": "2026-11-19"
  },
  "cod:FJ4170-002": {
-  "cota": 53.7210355987055,
-  "visto": "2026-11-06"
+  "cota": 49.99939759036145,
+  "visto": "2026-12-02"
  },
  "cod:JQ0597": {
   "cota": 58.25177993527508,
@@ -14140,7 +14140,7 @@
  "cod:395205-60": {
   "sin": 1,
   "porVentas": 1,
-  "visto": "2026-11-09"
+  "visto": "2026-12-02"
  },
  "cod:397344-13": {
   "sin": 1,
@@ -14150,7 +14150,7 @@
  "cod:397345-02": {
   "sin": 1,
   "porVentas": 1,
-  "visto": "2026-11-16"
+  "visto": "2026-12-02"
  },
  "cod:100210141": {
   "cota": 25.077742946708465,
@@ -14174,7 +14174,7 @@
  "cod:388973-87": {
   "sin": 1,
   "porVentas": 1,
-  "visto": "2026-11-15"
+  "visto": "2026-12-02"
  },
  "cod:DD1873-113": {
   "cota": 82.66,
@@ -31646,10 +31646,11 @@
   "ventas": 7,
   "url": "https://www.ebay.com/itm/357720318794?_skw=nike+DV0833-110&hash=item5349cae34a:g:0IAAAeSwoaBo5tZw",
   "usdVendido": 67.49,
-  "usdPublicado": 76,
+  "usdPublicado": 73.1,
+  "topePub": 0.25,
   "nValidas": 12,
-  "cota": 76,
-  "visto": "2026-11-17"
+  "cota": 73.1,
+  "visto": "2026-12-02"
  },
  "cod:DM0032-301": {
   "usd": 125,
@@ -39164,6 +39165,175 @@
   "sin": 1,
   "porVentas": 1,
   "nValidas": 2,
+  "visto": "2026-12-02"
+ },
+ "cod:393094-07": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-02"
+ },
+ "cod:308313-01": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-02"
+ },
+ "cod:388640-01": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-02"
+ },
+ "cod:392312-07": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-02"
+ },
+ "cod:392312-02": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-02"
+ },
+ "cod:393532-02": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-02"
+ },
+ "cod:387544-02": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-02"
+ },
+ "cod:398649-01": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-02"
+ },
+ "cod:388992-06": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-02"
+ },
+ "cod:397344-14": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-02"
+ },
+ "cod:392339-15": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-02"
+ },
+ "cod:398165-01": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-02"
+ },
+ "cod:369155-04": {
+  "cota": 27.107831325301206,
+  "visto": "2026-12-02"
+ },
+ "cod:397531-15": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-02"
+ },
+ "cod:392724-27": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-02"
+ },
+ "cod:392314-07": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-02"
+ },
+ "cod:387475-02": {
+  "sin": 1,
+  "porVentas": 1,
+  "nValidas": 1,
+  "visto": "2026-12-02"
+ },
+ "cod:396463-59": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-02"
+ },
+ "cod:DZ2794-104": {
+  "cota": 48.1921686746988,
+  "visto": "2026-12-02"
+ },
+ "cod:DQ8426-067": {
+  "usd": 91.38,
+  "n": 2,
+  "ventas": 5,
+  "url": "https://www.ebay.com/itm/226595450575?_skw=jordan+DQ8426-067&hash=item34c2242ecf:g:YScAAOSwNrZnrRDV",
+  "usdVendido": 91.38,
+  "usdPublicado": 93.95,
+  "topePub": 0.25,
+  "nValidas": 39,
+  "cota": 93.95,
+  "visto": "2026-12-02"
+ },
+ "cod:FN5214-141": {
+  "usd": 72.99,
+  "n": 2,
+  "ventas": 6,
+  "url": "https://www.ebay.com/itm/205215263367?_skw=jordan+FN5214-141&hash=item2fc7c86a87:g:ixsAAOSwOSxnP9fC",
+  "usdVendido": 72.99,
+  "usdPublicado": 89.97,
+  "topePub": 0.25,
+  "nValidas": 42,
+  "cota": 89.97,
+  "visto": "2026-12-02"
+ },
+ "cod:FB9881-600": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-02"
+ },
+ "cod:FQ1759-002": {
+  "sin": 1,
+  "porVentas": 1,
+  "nValidas": 1,
+  "visto": "2026-12-02"
+ },
+ "cod:FD2326-100": {
+  "usd": 99.99,
+  "n": 2,
+  "ventas": 2,
+  "url": "https://www.ebay.com/itm/286575987647?_skw=jordan+FD2326-100&hash=item42b9428bbf:g:8-IAAOSwKKhnxJse",
+  "usdVendido": 100,
+  "usdPublicado": 99.99,
+  "topePub": 0.25,
+  "nValidas": 14,
+  "cota": 99.99,
+  "visto": "2026-12-02"
+ },
+ "cod:DZ2522-100": {
+  "cota": 49.99939759036145,
+  "visto": "2026-12-02"
+ },
+ "cod:DV7183-100": {
+  "usd": 91.25,
+  "n": 3,
+  "ventas": 8,
+  "url": "https://www.ebay.com/itm/278237494348?_skw=nike+DV7183-100&hash=item40c83f3c4c:g:hFwAAOSwh3Bk-Ivc",
+  "usdVendido": 105.59,
+  "usdPublicado": 91.25,
+  "topePub": 0.25,
+  "nValidas": 18,
+  "cota": 91.25,
+  "visto": "2026-12-02"
+ },
+ "cod:DV0821-400": {
+  "usd": 79.96,
+  "n": 1,
+  "ventas": 2,
+  "url": "https://www.ebay.com/itm/285548752190?_skw=nike+DV0821-400&hash=item427c082d3e:g:KdkAAOSw9AtlSnoF&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kxkOe8opnsrKcrYeRpzMLO7gcTaLY2HLqAHxrAlJ2qhqzDCycQhWpoGkje9%2BS8wQmEIUH%2B6DKy3Oqfb1a%2FQ9plwVlrLYBe%2BeN3XkvKj%2FCmYl%2BrTm2tsQXNbvCb0XGm0Cg3fO8V9VMl%2FpJVTzeg26vG8LMK9PfIlIltcTyMNJhQrG%2BLzEiND9nd9WNE61LyrRf83Lq2HicOdqSTR4jQWgcn9%2FWDFI5hVEyrSZuf6ptZ%2Fx65L6JWhDdVaidimS3X1jkiIbTiOO3AIxsVHcxUin9%2FpkSktsrD1MuoBrsSpMrKiA%3D%3D",
+  "usdVendido": 100,
+  "usdPublicado": 79.96,
+  "topePub": 0.25,
+  "nValidas": 16,
+  "cota": 79.96,
   "visto": "2026-12-02"
  }
 }

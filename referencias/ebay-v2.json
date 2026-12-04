@@ -17645,7 +17645,7 @@
   "sin": 1,
   "porVentas": 1,
   "nValidas": 1,
-  "visto": "2026-11-25"
+  "visto": "2026-12-04"
  },
  "cod:JZ0170": {
   "sin": 1,
@@ -17792,7 +17792,7 @@
  "cod:JE9016": {
   "sin": 1,
   "porVentas": 1,
-  "visto": "2026-11-12"
+  "visto": "2026-12-04"
  },
  "cod:MLBJS526106-NV2": {
   "sin": 1,
@@ -28781,11 +28781,13 @@
  "cod:JI8858": {
   "sin": 1,
   "porVentas": 1,
-  "visto": "2026-11-15"
+  "visto": "2026-12-04"
  },
  "cod:JE8993": {
-  "cota": 12.778913738019169,
-  "visto": "2026-11-13"
+  "sin": 1,
+  "porVentas": 1,
+  "nValidas": 2,
+  "visto": "2026-12-04"
  },
  "cod:JY7659": {
   "sin": 1,
@@ -39646,6 +39648,11 @@
   "usd": 46.94,
   "n": 7,
   "url": "https://www.ebay.com/itm/292464430448?hash=item44183d0d70:g:ACMAAeSwB71rEi0z",
+  "visto": "2026-12-04"
+ },
+ "cod:JM2394": {
+  "sin": 1,
+  "porVentas": 1,
   "visto": "2026-12-04"
  }
 }

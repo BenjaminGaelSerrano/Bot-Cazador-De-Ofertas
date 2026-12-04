@@ -18505,7 +18505,7 @@
  "cod:KC5166": {
   "sin": 1,
   "porVentas": 1,
-  "visto": "2026-11-27"
+  "visto": "2026-12-04"
  },
  "cod:525918-01": {
   "sin": 1,
@@ -31047,15 +31047,8 @@
   "visto": "2026-11-16"
  },
  "cod:HJ1990-297": {
-  "usd": 48.92,
-  "n": 1,
-  "ventas": 4,
-  "url": "https://www.ebay.com/itm/358379060090?_skw=nike+HJ1990-297&hash=item53710e7b7a:g:71MAAeSwaMJpxdba",
-  "usdVendido": 49.99,
-  "usdPublicado": 48.92,
-  "nValidas": 32,
-  "cota": 48.92,
-  "visto": "2026-11-17"
+  "cota": 44.1,
+  "visto": "2026-12-04"
  },
  "cod:F01L00374-6941": {
   "sin": 1,
@@ -39726,6 +39719,10 @@
  "cod:KE2295": {
   "sin": 1,
   "porVentas": 1,
+  "visto": "2026-12-04"
+ },
+ "ean:8426017080651": {
+  "sin": 1,
   "visto": "2026-12-04"
  }
 }

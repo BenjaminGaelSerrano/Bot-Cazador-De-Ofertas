@@ -15407,7 +15407,7 @@
  "cod:HP7170": {
   "sin": 1,
   "porVentas": 1,
-  "visto": "2026-11-12"
+  "visto": "2026-12-04"
  },
  "cod:IG6554": {
   "sin": 1,
@@ -35221,7 +35221,7 @@
   "sin": 1,
   "porVentas": 1,
   "nValidas": 1,
-  "visto": "2026-11-24"
+  "visto": "2026-12-04"
  },
  "cod:KR2956": {
   "sin": 1,
@@ -39704,6 +39704,26 @@
   "visto": "2026-12-04"
  },
  "cod:091824-08": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-04"
+ },
+ "cod:KB5966": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-04"
+ },
+ "cod:KB6966": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-04"
+ },
+ "cod:KF0709": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-04"
+ },
+ "cod:KE2295": {
   "sin": 1,
   "porVentas": 1,
   "visto": "2026-12-04"

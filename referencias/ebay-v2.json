@@ -40011,5 +40011,47 @@
  "ean:3423222118327": {
   "sin": 1,
   "visto": "2026-12-04"
+ },
+ "cod:IF8832": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-04"
+ },
+ "cod:IF3447": {
+  "sin": 1,
+  "porVentas": 1,
+  "nValidas": 1,
+  "visto": "2026-12-04"
+ },
+ "cod:ID2056": {
+  "usd": 127.98,
+  "n": 2,
+  "ventas": 3,
+  "url": "https://www.ebay.com/itm/235907233806?_skw=adidas+ID2056&hash=item36ed2ab80e:g:r3QAAOSwJuZngB2K",
+  "usdVendido": 135.89,
+  "usdPublicado": 127.98,
+  "topePub": 0.25,
+  "nValidas": 8,
+  "cota": 127.98,
+  "visto": "2026-12-04"
+ },
+ "cod:IF3446": {
+  "cota": 30.30242424242424,
+  "visto": "2026-12-04"
+ },
+ "cod:HP7216": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-04"
+ },
+ "cod:IE8081": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-04"
+ },
+ "cod:HQ0267": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-04"
  }
 }

@@ -9806,7 +9806,7 @@
  },
  "ean:3349668627523": {
   "sin": 1,
-  "visto": "2026-11-04"
+  "visto": "2026-12-07"
  },
  "cod:IH9016": {
   "cota": 108.97371794871795,
@@ -10266,8 +10266,8 @@
  "ean:8411061972656": {
   "usd": 72.99,
   "n": 6,
-  "url": "https://www.ebay.com/itm/327039933988?hash=item4c25195e24:g:htsAAeSw13Jq7j2a&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7nuYOY5GR8NXIRLTRl6b9HPNJKF3agQLMjnm14786JRWHe4aWtU4gacfzs%2FX3dirEGKP0yGzyqaJOFFpnSzd%2BH9lZCCYn%2FSEJmJHIhmVyBCyXPLmVbzoExKN75089s%2FL9VTS2rJpV8m1TxHO%2FbV6ahUtD2EzMPI%2FuJlXcMuY3LEXYY4Qf4gptErrzYONBbOi8Jd0G6GB9U4pydk9X2UzO1jaUjVUQgTzQeU5hfGsve9qrce4ItybngYrCi%2FjjorpYpEOx0uhX899elvNQW4fAJE",
-  "visto": "2026-11-27"
+  "url": "https://www.ebay.com/itm/327039933988?hash=item4c25195e24:g:htsAAeSw13Jq7j2a&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7nuYOY5GR8NXIRLTRl6b9HPNJKF3agQLMjnm14786JRWHe4aWtU4gacfzs%2FX3dirEGKP0yGzyqaJOFFpnSzd%2BH9lZCCYn%2FSEJmJHIhmVyBCyXPLmVbzoExKN75089s%2FL9USkhyS7xhQuutquYyiaML7WtOfGLaMgWez9u10yFlqIz3ZvTJa4Jf5NKKw%2FZF5hOEw7qbQbKZbkTQrHAbxNhpJaxjwre%2FTjtkq7XDWFr3M9qBuv2gzjt%2FL5CQRWnXT2bo%2B1NnXV8y41CddsDSKRymp",
+  "visto": "2026-12-07"
  },
  "ean:8411061982075": {
   "sin": 1,
@@ -12567,7 +12567,7 @@
   "sin": 1,
   "porVentas": 1,
   "nValidas": 1,
-  "visto": "2026-11-18"
+  "visto": "2026-12-07"
  },
  "cod:HQ3950-102": {
   "cota": 122.69877300613497,
@@ -13215,8 +13215,8 @@
  "cod:JZ9343": {
   "sin": 1,
   "porVentas": 1,
-  "nValidas": 2,
-  "visto": "2026-11-18"
+  "nValidas": 1,
+  "visto": "2026-12-07"
  },
  "cod:NBPTT325202-PR1": {
   "sin": 1,
@@ -28984,8 +28984,10 @@
   "visto": "2026-12-03"
  },
  "ean:3349668664733": {
-  "sin": 1,
-  "visto": "2026-11-16"
+  "usd": 139.99,
+  "n": 6,
+  "url": "https://www.ebay.com/itm/168462486007?hash=item27392589f7:g:dMsAAeSweXhrDUoz",
+  "visto": "2026-12-07"
  },
  "ean:3349668627530": {
   "usd": 89.44,
@@ -28994,16 +28996,16 @@
   "visto": "2026-12-07"
  },
  "ean:3349668641833": {
-  "usd": 101.5,
-  "n": 7,
-  "url": "https://www.ebay.com/itm/398155744825?hash=item5cb3ee8639:g:aSEAAeSwHFtqTvnb&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7mvO29mM1eOM9nDzJ3GUP7myJ4Gjj%2BJmYgA08605M8bE9WYu3dDaKY0HXpe1r1FDBKp%2BzkqL0KgcL%2B04XabRI78N4iJ8DklA4KXDZpYAQ%2FDBGUpIcLJfzmlI6wmZj5ygtHODv2IDYuzJAtmrtKOI7v1wmjLtkzO6qcm%2B1MaAkca92nGjnd7Kyy9BbQjjTRXLSuSs5orJUzXbufrpT72geX0oi73s%2Fq6RdbVpVmP%2BH1CGqek%2B%2FBuU3Aynz2moezkgb%2Ftzbp9fPKHm1K9hKbzyPl1",
-  "visto": "2026-11-16"
+  "usd": 103.24,
+  "n": 8,
+  "url": "https://www.ebay.com/itm/398155744825?hash=item5cb3ee8639:g:aSEAAeSwHFtqTvnb&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7mvO29mM1eOM9nDzJ3GUP7myJ4Gjj%2BJmYgA08605M8bE9WYu3dDaKY0HXpe1r1FDBKp%2BzkqL0KgcL%2B04XabRI78N4iJ8DklA4KXDZpYAQ%2FDBGUpIcLJfzmlI6wmZj5ygtHdaimKBt4MwGwBY2fIX918I%2Fzl%2Bo11vRHf20ObgpnfkR2eyoeFl9fRyYk7Ddfiln98ZsjdKMHdoSMJn6UoEAWwkN%2B1uhbblYZBqDwTQZVw4Y4idMcYsV5U0bXBDn4mgWCUC8G1mTFHi2SDXDiu5Ndw",
+  "visto": "2026-12-07"
  },
  "ean:3349668515660": {
-  "usd": 55.49,
-  "n": 15,
-  "url": "https://www.ebay.com/itm/327326204298?hash=item4c3629818a:g:9vUAAeSwueVqxDGA",
-  "visto": "2026-11-16"
+  "usd": 65.78,
+  "n": 12,
+  "url": "https://www.ebay.com/itm/366686030786?hash=item556030cbc2:g:NMAAAeSw8lpqsyFv",
+  "visto": "2026-12-07"
  },
  "cod:50602": {
   "sin": 1,
@@ -30317,10 +30319,10 @@
   "visto": "2026-11-24"
  },
  "ean:3349668582297": {
-  "usd": 85.55,
-  "n": 16,
-  "url": "https://www.ebay.com/itm/398356569513?hash=item5cbfe6dda9:g:H1MAAeSwXyxqmgv1&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7m%2Fauw6FgXS6IQPdSzK5RJCXaeZZYouYsJu6TL8WoiLnmWeTZWtxWxIyReBPgqf12w44XaV4c3wK53iPxn05vmzp%2FjCnciW33XIu%2FcRkq3r%2FW2CaYrMzxj2xOJuEaxDIf1C1BvOvETS29rrjay9ogBASwL1DyMvF2NJNzsMgSB0y13xDI7ayv3kuiQPK%2FUf0lhgkySxAM8KMCI952qwejsGbOJJS5yaQLL9g2rbOVw%2FsB%2BeBDw1bouCIPCCO2dLFAHE6SJpq6%2Fx6wgmyu5A4OBc",
-  "visto": "2026-11-23"
+  "usd": 82.99,
+  "n": 15,
+  "url": "https://www.ebay.com/itm/398356569513?hash=item5cbfe6dda9:g:H1MAAeSwXyxqmgv1&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7m%2Fauw6FgXS6IQPdSzK5RJCXaeZZYouYsJu6TL8WoiLnmWeTZWtxWxIyReBPgqf12w44XaV4c3wK53iPxn05vmzp%2FjCnciW33XIu%2FcRkq3r%2FW2CaYrMzxj2xOJuEaxDIf3X5Hb6mr2U5DXGw9jLpCKwSLEp89zNetw4dN053C%2BwnBSoI7XpdYn79WksCF89xa%2FWC1ONyyh%2FCS6t4hyf0ktoa1%2BAW56Olo3xrbBnGR9GaJ5yvaNsfaJam6JvAlQnJJMdOTawbdfw659s6zoVqZ7V",
+  "visto": "2026-12-07"
  },
  "cod:25743": {
   "sin": 1,
@@ -32833,7 +32835,7 @@
  },
  "ean:3349668627479": {
   "sin": 1,
-  "visto": "2026-11-17"
+  "visto": "2026-12-07"
  },
  "ean:3349668662937": {
   "sin": 1,
@@ -40825,6 +40827,14 @@
  "cod:HZ262J48-0005-": {
   "sin": 1,
   "porVentas": 1,
+  "visto": "2026-12-07"
+ },
+ "ean:3349668568093": {
+  "sin": 1,
+  "visto": "2026-12-07"
+ },
+ "ean:3349668614516": {
+  "sin": 1,
   "visto": "2026-12-07"
  }
 }

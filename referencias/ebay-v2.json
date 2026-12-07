@@ -31340,8 +31340,8 @@
   "visto": "2026-11-17"
  },
  "cod:JI3198": {
-  "cota": 58.64135802469136,
-  "visto": "2026-11-18"
+  "cota": 33.332727272727276,
+  "visto": "2026-12-07"
  },
  "cod:HJ4497-001": {
   "cota": 62.69529780564263,
@@ -40069,5 +40069,82 @@
  "ean:3349668596355": {
   "sin": 1,
   "visto": "2026-12-05"
+ },
+ "cod:JI1866": {
+  "sin": 1,
+  "porVentas": 1,
+  "nValidas": 1,
+  "visto": "2026-12-07"
+ },
+ "cod:JP9997": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-07"
+ },
+ "cod:JI3272": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-07"
+ },
+ "cod:JI2713": {
+  "cota": 30.30242424242424,
+  "visto": "2026-12-07"
+ },
+ "cod:JQ3014": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-07"
+ },
+ "cod:JI3276": {
+  "cota": 30.30242424242424,
+  "visto": "2026-12-07"
+ },
+ "cod:JI3277": {
+  "cota": 30.30242424242424,
+  "visto": "2026-12-07"
+ },
+ "cod:JI2003": {
+  "sin": 1,
+  "porVentas": 1,
+  "nValidas": 2,
+  "visto": "2026-12-07"
+ },
+ "cod:JI3087": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-07"
+ },
+ "cod:JI2753": {
+  "sin": 1,
+  "porVentas": 1,
+  "nValidas": 2,
+  "visto": "2026-12-07"
+ },
+ "cod:JQ6469": {
+  "usd": 82.48,
+  "n": 2,
+  "ventas": 2,
+  "url": "https://www.ebay.com/itm/389478288092?_skw=adidas+JQ6469&hash=item5aaeb70adc:g:uOkAAeSwzYNpXuXS&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kObxpvOCphMJm4X8%2B9eWrxyNdyP6IQA0hQVgBIiOtYm8lmXvq8PZXQSb87SArqKIlDj4nm9hxJrd%2ByxAws2osxSB2wigsGWfiC5YmNemLbh8Lq%2BBgBQzODmb67ld1NXW0aPv2OBqPQBoAs9KYGjSRoFvS55D0gcWP9e6ZmQk%2F036enaGTVACbxxhL%2BF64%2BqPMSdc71At1FF1yoaZXbFmnuEpTGwwgrNpwz7wVrtLIoonKr7ZDVZUuHBgC%2FKjsveSASzQcNOSoj0FuRH3anOIGagx5BY2UPO8n%2BpaGhffuSpQ%3D%3D",
+  "usdVendido": 94.99,
+  "usdPublicado": 82.48,
+  "topePub": 0.25,
+  "nValidas": 4,
+  "cota": 82.48,
+  "visto": "2026-12-07"
+ },
+ "cod:JI3270": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-07"
+ },
+ "cod:JI3531": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-07"
+ },
+ "cod:IN4649": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-07"
  }
 }

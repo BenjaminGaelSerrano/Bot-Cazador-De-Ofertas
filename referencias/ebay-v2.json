@@ -33352,7 +33352,7 @@
  "cod:DX0687-226": {
   "sin": 1,
   "porVentas": 1,
-  "visto": "2026-11-17"
+  "visto": "2026-12-10"
  },
  "cod:634323-87": {
   "sin": 1,
@@ -33825,8 +33825,7 @@
  "cod:KD2107": {
   "sin": 1,
   "porVentas": 1,
-  "nValidas": 1,
-  "visto": "2026-11-18"
+  "visto": "2026-12-10"
  },
  "cod:JC9557": {
   "sin": 1,
@@ -42079,6 +42078,31 @@
   "visto": "2026-12-10"
  },
  "cod:FIFMI52610026-": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-10"
+ },
+ "cod:NBAJK525203-BK2": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-10"
+ },
+ "cod:IR0335": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-10"
+ },
+ "cod:F23L004401994": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-10"
+ },
+ "cod:HZ252B05604-401": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-10"
+ },
+ "cod:KB2532": {
   "sin": 1,
   "porVentas": 1,
   "visto": "2026-12-10"

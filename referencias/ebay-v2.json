@@ -38139,7 +38139,7 @@
   "visto": "2026-12-01"
  },
  "cod:JQ9475": {
-  "cota": 75.67507507507507,
+  "cota": 66.06546546546546,
   "visto": "2026-12-10"
  },
  "cod:JR3561": {
@@ -41989,6 +41989,96 @@
   "visto": "2026-12-10"
  },
  "cod:JZ0231": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-10"
+ },
+ "cod:NBAHD325203-BK1": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-10"
+ },
+ "cod:NBPTS500002-YL1": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-10"
+ },
+ "cod:NBASH725102-BK3": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-10"
+ },
+ "cod:NBATT32205-YEL2": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-10"
+ },
+ "cod:NBAHD525210-BK1": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-10"
+ },
+ "cod:NBASH525208-BK2": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-10"
+ },
+ "cod:NBAJK525102-BK3": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-10"
+ },
+ "cod:NBAHD525201-BK1": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-10"
+ },
+ "cod:NBASH725102-BK2": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-10"
+ },
+ "cod:NBACT625206-NV1": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-10"
+ },
+ "cod:NBACT625207-LB1": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-10"
+ },
+ "cod:NBASH625206-PK1": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-10"
+ },
+ "cod:NBASH325204-BK2": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-10"
+ },
+ "cod:NBASH600001-PR1": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-10"
+ },
+ "cod:NBATS321000-BLK3": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-10"
+ },
+ "cod:NBASH600001-BK1": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-10"
+ },
+ "cod:NBATS600001-WH2": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-10"
+ },
+ "cod:FIFMI52610026-": {
   "sin": 1,
   "porVentas": 1,
   "visto": "2026-12-10"

@@ -9189,10 +9189,10 @@
   "visto": "2026-12-01"
  },
  "ean:3614273069557": {
-  "usd": 119.69,
-  "n": 10,
-  "url": "https://www.ebay.com/itm/800393177846?hash=itemba5b26aaf6:g:w9YAAeSwIWBqYc0Q",
-  "visto": "2026-12-09"
+  "usd": 102.5,
+  "n": 12,
+  "url": "https://www.ebay.com/itm/940041563804?hash=itemdaded7ee9c:g:49AAAeSwgmNq3peC",
+  "visto": "2026-12-18"
  },
  "ean:3614273776127": {
   "usd": 130,
@@ -9201,10 +9201,10 @@
   "visto": "2026-12-01"
  },
  "ean:3614270561634": {
-  "usd": 85.45,
-  "n": 24,
-  "url": "https://www.ebay.com/itm/168696390971?hash=item274716a53b:g:QgkAAeSwKcBqrDz7",
-  "visto": "2026-12-09"
+  "usd": 80,
+  "n": 25,
+  "url": "https://www.ebay.com/itm/227659363732?hash=item35018e3594:g:VCAAAeSwektrHcr-",
+  "visto": "2026-12-18"
  },
  "ean:3614273898478": {
   "usd": 122.99,
@@ -9213,10 +9213,10 @@
   "visto": "2026-12-09"
  },
  "ean:3614274329384": {
-  "usd": 135.75,
-  "n": 8,
-  "url": "https://www.ebay.com/itm/287739199449?hash=item42fe97bfd9:g:8eQAAeSwEkVq~bpG",
-  "visto": "2026-12-09"
+  "usd": 89.94,
+  "n": 9,
+  "url": "https://www.ebay.com/itm/377633389395?hash=item57ecb43b53:g:weYAAeSwDtRq9102&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiKN7qNJDUhadqezpb%2B9Zmaov%2Fn%2BfqGDKKi4vZTAZ3Q0VQ84i9Mw2XpcjY8QmUEbeuVJQWiRhW8Mq6g5mn%2BB1vey0QmLkex%2BGDMZGTTVgYT22%2BmN4S0yUDslr%2Bki8xid6L76lGB6gPJXG5Tqw7GawBzi8%2FXphJL1AWsK7C7nbTt6YdgtpDBLzIWgoNpM2fazk7Ry2m55KacmBpWu2vUh3HI8i8loGQ5kIdtl2v%2FTyN%2BUXcJ7jeJufLYXprCYACeF4Fe3MCoPhGQG9sk7T9hdZRFd",
+  "visto": "2026-12-18"
  },
  "ean:3614274266801": {
   "sin": 1,
@@ -9233,10 +9233,10 @@
   "visto": "2026-12-09"
  },
  "ean:3614274169706": {
-  "usd": 99.5,
-  "n": 7,
-  "url": "https://www.ebay.com/itm/287519053972?hash=item42f1789894:g:xCoAAeSwiJ5p-MTJ",
-  "visto": "2026-12-09"
+  "usd": 119,
+  "n": 5,
+  "url": "https://www.ebay.com/itm/236965077773?hash=item372c38230d:g:KnEAAeSwLqJp3VBO",
+  "visto": "2026-12-18"
  },
  "ean:3614274380392": {
   "sin": 1,
@@ -12032,7 +12032,7 @@
  },
  "ean:3614274025637": {
   "sin": 1,
-  "visto": "2026-11-11"
+  "visto": "2026-12-18"
  },
  "ean:3423478974654": {
   "usd": 42.09,
@@ -43664,6 +43664,10 @@
   "usd": 87.5,
   "n": 6,
   "url": "https://www.ebay.com/itm/860079898374?hash=itemc840c1bf06:g:Ba8AAeSwhRJq3Pui",
+  "visto": "2026-12-18"
+ },
+ "cod:DH3158-101": {
+  "cota": 47.618452380952384,
   "visto": "2026-12-18"
  }
 }

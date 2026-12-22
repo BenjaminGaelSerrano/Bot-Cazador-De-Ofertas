@@ -44258,5 +44258,33 @@
   "sin": 1,
   "porVentas": 1,
   "visto": "2026-12-22"
+ },
+ "cod:ID3171": {
+  "cota": 73.56,
+  "visto": "2026-12-22"
+ },
+ "cod:IE3438": {
+  "cota": 67.84601769911504,
+  "visto": "2026-12-22"
+ },
+ "cod:IE7002": {
+  "cota": 32.44778761061947,
+  "visto": "2026-12-22"
+ },
+ "cod:IE5897": {
+  "cota": 32.44778761061947,
+  "visto": "2026-12-22"
+ },
+ "cod:ID2054": {
+  "usd": 89.99,
+  "n": 2,
+  "ventas": 3,
+  "url": "https://www.ebay.com/itm/317167900283?_skw=adidas+ID2054&hash=item49d8ae167b:g:JvoAAeSwmvpomf-T",
+  "usdVendido": 89.99,
+  "usdPublicado": 89.99,
+  "topePub": 0.25,
+  "nValidas": 9,
+  "cota": 89.99,
+  "visto": "2026-12-22"
  }
 }

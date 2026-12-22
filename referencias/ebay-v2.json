@@ -44209,5 +44209,49 @@
  "cod:JP9998": {
   "cota": 73.74572271386431,
   "visto": "2026-12-22"
+ },
+ "cod:388981-06": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-22"
+ },
+ "cod:399936-03": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-22"
+ },
+ "cod:HQ5725-200": {
+  "cota": 61.94631268436578,
+  "visto": "2026-12-22"
+ },
+ "cod:DM4044-108": {
+  "usd": 69.99,
+  "n": 2,
+  "ventas": 8,
+  "url": "https://www.ebay.com/itm/358371923275?_skw=nike+DM4044-108&hash=item5370a1954b:g:5EoAAeSwDgxp8PMA",
+  "usdVendido": 69.99,
+  "usdPublicado": 85.5,
+  "topePub": 0.25,
+  "nValidas": 30,
+  "cota": 85.5,
+  "visto": "2026-12-22"
+ },
+ "cod:HV4091-102": {
+  "cota": 89.97,
+  "visto": "2026-12-22"
+ },
+ "cod:384139-04": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-22"
+ },
+ "cod:398846-38": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-22"
+ },
+ "cod:FZ5630-102": {
+  "cota": 29.49793510324484,
+  "visto": "2026-12-22"
  }
 }

@@ -246,5 +246,13 @@
  "moov:NIDM4044-108": {
   "precio": 59999,
   "fecha": "2026-12-22"
+ },
+ "dexter:NICW4555-102": {
+  "precio": 54999,
+  "fecha": "2026-12-29"
+ },
+ "stockcenter:NICW4555-102": {
+  "precio": 54999,
+  "fecha": "2026-12-29"
  }
 }

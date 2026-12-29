@@ -19706,7 +19706,7 @@
  "cod:JX0021": {
   "sin": 1,
   "porVentas": 1,
-  "visto": "2026-11-15"
+  "visto": "2026-12-29"
  },
  "cod:525917-69": {
   "sin": 1,
@@ -44598,6 +44598,38 @@
   "topePub": 0.25,
   "nValidas": 3,
   "cota": 53.25,
+  "visto": "2026-12-29"
+ },
+ "cod:312036-07": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-29"
+ },
+ "cod:CW4555-102": {
+  "usd": 54.99,
+  "n": 2,
+  "ventas": 9,
+  "url": "https://www.ebay.com/itm/257273066055?_skw=nike+CW4555-102&hash=item3be6ab7247:g:Z~EAAeSwlRFpSjzv",
+  "usdVendido": 57.99,
+  "usdPublicado": 54.99,
+  "topePub": 0.25,
+  "nValidas": 21,
+  "cota": 54.99,
+  "visto": "2026-12-29"
+ },
+ "cod:KC5221": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-29"
+ },
+ "cod:KE9100": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-29"
+ },
+ "cod:691767-65": {
+  "sin": 1,
+  "porVentas": 1,
   "visto": "2026-12-29"
  }
 }

@@ -38585,7 +38585,7 @@
  "cod:NBACA500001-BK1": {
   "sin": 1,
   "porVentas": 1,
-  "visto": "2026-12-02"
+  "visto": "2026-12-28"
  },
  "cod:IM5918-010": {
   "sin": 1,
@@ -38728,7 +38728,7 @@
  "cod:HHSS5341-": {
   "sin": 1,
   "porVentas": 1,
-  "visto": "2026-12-02"
+  "visto": "2026-12-28"
  },
  "cod:DM0032-017": {
   "cota": 120.48132530120482,
@@ -38756,7 +38756,7 @@
  "cod:NBACA525209-BK3": {
   "sin": 1,
   "porVentas": 1,
-  "visto": "2026-12-16"
+  "visto": "2026-12-28"
  },
  "cod:NBACA500001-BK2": {
   "sin": 1,
@@ -38766,7 +38766,7 @@
  "cod:HHSS4374-": {
   "sin": 1,
   "porVentas": 1,
-  "visto": "2026-12-09"
+  "visto": "2026-12-28"
  },
  "cod:FV7388-017": {
   "sin": 1,
@@ -44530,6 +44530,12 @@
   "visto": "2026-12-28"
  },
  "cod:397648-02": {
+  "sin": 1,
+  "porVentas": 1,
+  "nValidas": 1,
+  "visto": "2026-12-28"
+ },
+ "cod:6HSSMM19228-": {
   "sin": 1,
   "porVentas": 1,
   "nValidas": 1,

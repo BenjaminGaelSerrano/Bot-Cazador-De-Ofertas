@@ -4759,7 +4759,7 @@
  "cod:A12596C": {
   "sin": 1,
   "porVentas": 1,
-  "visto": "2026-11-17"
+  "visto": "2026-12-29"
  },
  "cod:393504-02": {
   "sin": 1,
@@ -4966,7 +4966,7 @@
  "cod:A12595C": {
   "sin": 1,
   "porVentas": 1,
-  "visto": "2026-11-17"
+  "visto": "2026-12-29"
  },
  "cod:398446-02": {
   "sin": 1,
@@ -40356,7 +40356,7 @@
  "cod:NBAJK525101-BK1": {
   "sin": 1,
   "porVentas": 1,
-  "visto": "2026-12-07"
+  "visto": "2026-12-29"
  },
  "cod:NBAPT326106-BK1": {
   "sin": 1,
@@ -44586,6 +44586,18 @@
  "cod:NBACA500013-BL1": {
   "sin": 1,
   "porVentas": 1,
+  "visto": "2026-12-29"
+ },
+ "cod:A08789C": {
+  "usd": 53.25,
+  "n": 1,
+  "ventas": 3,
+  "url": "https://www.ebay.com/itm/157527327027?_skw=converse+A08789C&hash=item24ad5c4133:g:4CcAAeSwSY9pNPLz",
+  "usdVendido": 59,
+  "usdPublicado": 53.25,
+  "topePub": 0.25,
+  "nValidas": 3,
+  "cota": 53.25,
   "visto": "2026-12-29"
  }
 }

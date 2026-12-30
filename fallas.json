@@ -4,5 +4,11 @@
   "desde": "2026-10-23",
   "ultimaVez": "2026-12-30",
   "avisado": true
+ },
+ "dash": {
+  "tipo": "interno",
+  "desde": "2026-12-30",
+  "ultimaVez": "2026-12-30",
+  "avisado": true
  }
 }

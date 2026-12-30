@@ -10348,7 +10348,7 @@
  "cod:NBACT625202-PK1": {
   "sin": 1,
   "porVentas": 1,
-  "visto": "2026-12-01"
+  "visto": "2026-12-30"
  },
  "cod:NBATS525113-BK1": {
   "sin": 1,
@@ -11562,7 +11562,7 @@
  "cod:HS5755-IMCPKBK": {
   "sin": 1,
   "porVentas": 1,
-  "visto": "2026-11-17"
+  "visto": "2026-12-30"
  },
  "cod:HT8032-CBURED1": {
   "sin": 1,
@@ -12152,7 +12152,7 @@
  "cod:F12L02009160": {
   "sin": 1,
   "porVentas": 1,
-  "visto": "2026-11-17"
+  "visto": "2026-12-30"
  },
  "cod:CN8490-002": {
   "cota": 84.14174757281553,
@@ -12539,8 +12539,8 @@
   "visto": "2026-11-17"
  },
  "cod:1203A330": {
-  "cota": 70.43962264150943,
-  "visto": "2026-11-16"
+  "cota": 81.87076023391813,
+  "visto": "2026-12-30"
  },
  "cod:HZ262P51143-039": {
   "sin": 1,
@@ -12697,7 +12697,7 @@
  "cod:HZ252T05104-T346": {
   "sin": 1,
   "porVentas": 1,
-  "visto": "2026-11-17"
+  "visto": "2026-12-30"
  },
  "cod:DR6364-102": {
   "cota": 21.94294670846395,
@@ -12778,7 +12778,7 @@
  "cod:F11L019623538": {
   "sin": 1,
   "porVentas": 1,
-  "visto": "2026-11-17"
+  "visto": "2026-12-30"
  },
  "cod:MLBJK325202-WH1": {
   "sin": 1,
@@ -13101,7 +13101,7 @@
  "cod:F12TR008563675": {
   "sin": 1,
   "porVentas": 1,
-  "visto": "2026-11-17"
+  "visto": "2026-12-30"
  },
  "cod:JV7157": {
   "sin": 1,
@@ -16538,8 +16538,16 @@
   "visto": "2026-12-02"
  },
  "cod:CZ8823-010": {
-  "cota": 37.61692789968652,
-  "visto": "2026-11-17"
+  "usd": 38.99,
+  "n": 3,
+  "ventas": 7,
+  "url": "https://www.ebay.com/itm/880081066065?_skw=nike+CZ8823-010&hash=itemcce8eb5851:g:bX8AAeSws65qHliR&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiKm5%2BSW56Oio3J85BBAFdS8w6ULXM0%2B%2FxaBIc7IXUGbfMT2yWnPRdP7S3ebyPxFJmHcbYgrdUfx%2FoBCqAjGfEiNzIlMW5pOQmfvBHAWk25L%2F98pQNfj8oRXCi%2FIDzjHU8xx4wYuk%2FUIW1V8GeZu14%2FWEgtWhftr8q4YYvVBq%2B4DjBEM3x5nKNtRqskRSLXjsz1PnvjxPa%2BpJ%2BHFiPKIe6rOj9cqXeFkUvkmGbHfe%2BZ4zxZ7ULGk9Q%2BSlu%2BpCN2Dr3TX3i02g8Ac7L9B5skN8ZfqGAn%2F6QSDlGRVD3htsNGpKA%3D%3D",
+  "usdVendido": 49.99,
+  "usdPublicado": 38.99,
+  "topePub": 0.25,
+  "nValidas": 48,
+  "cota": 38.99,
+  "visto": "2026-12-30"
  },
  "cod:JQ2315": {
   "sin": 1,
@@ -16719,7 +16727,7 @@
  "cod:1387407-001": {
   "sin": 1,
   "porVentas": 1,
-  "visto": "2026-11-15"
+  "visto": "2026-12-30"
  },
  "cod:FQ7261-002": {
   "cota": 79.99,
@@ -16733,7 +16741,7 @@
   "sin": 1,
   "porVentas": 1,
   "nValidas": 1,
-  "visto": "2026-12-02"
+  "visto": "2026-12-30"
  },
  "cod:3028236-001": {
   "sin": 1,
@@ -16799,7 +16807,7 @@
  "cod:IB6032-302": {
   "sin": 1,
   "porVentas": 1,
-  "visto": "2026-11-15"
+  "visto": "2026-12-30"
  },
  "cod:HJ4241-010": {
   "sin": 1,
@@ -17174,7 +17182,7 @@
  "cod:6018084-002": {
   "sin": 1,
   "porVentas": 1,
-  "visto": "2026-11-15"
+  "visto": "2026-12-30"
  },
  "cod:IH1757-369": {
   "cota": 92.30707692307692,
@@ -17792,7 +17800,7 @@
  "cod:MLBSH500001-NVY": {
   "sin": 1,
   "porVentas": 1,
-  "visto": "2026-11-29"
+  "visto": "2026-12-30"
  },
  "cod:JE9016": {
   "sin": 1,
@@ -17846,7 +17854,7 @@
  "cod:KA8694": {
   "sin": 1,
   "porVentas": 1,
-  "visto": "2026-11-24"
+  "visto": "2026-12-30"
  },
  "cod:KD6415": {
   "sin": 1,
@@ -19793,7 +19801,7 @@
  "cod:JY7031": {
   "sin": 1,
   "porVentas": 1,
-  "visto": "2026-12-01"
+  "visto": "2026-12-30"
  },
  "cod:IH1709": {
   "sin": 1,
@@ -19964,8 +19972,8 @@
   "visto": "2026-11-29"
  },
  "cod:IF4505": {
-  "cota": 47.908575757575754,
-  "visto": "2026-12-05"
+  "cota": 40.935087719298245,
+  "visto": "2026-12-30"
  },
  "cod:IQ2328-901": {
   "sin": 1,
@@ -20496,8 +20504,10 @@
   "visto": "2026-11-06"
  },
  "cod:HV2180-437": {
-  "cota": 24.527672955974843,
-  "visto": "2026-11-16"
+  "sin": 1,
+  "porVentas": 1,
+  "nValidas": 2,
+  "visto": "2026-12-30"
  },
  "cod:DX6012-010": {
   "sin": 1,
@@ -20816,7 +20826,7 @@
  "cod:FN2405-069": {
   "sin": 1,
   "porVentas": 1,
-  "visto": "2026-11-15"
+  "visto": "2026-12-30"
  },
  "cod:168120E": {
   "sin": 1,
@@ -24130,7 +24140,7 @@
  "cod:IF2624-011": {
   "sin": 1,
   "porVentas": 1,
-  "visto": "2026-11-29"
+  "visto": "2026-12-30"
  },
  "cod:FJ7791-005": {
   "cota": 59.99,
@@ -25053,7 +25063,7 @@
  "cod:JQ7916": {
   "sin": 1,
   "porVentas": 1,
-  "visto": "2026-11-29"
+  "visto": "2026-12-30"
  },
  "cod:U01FB043": {
   "sin": 1,
@@ -27023,12 +27033,12 @@
  "cod:NBATT325102-BK1": {
   "sin": 1,
   "porVentas": 1,
-  "visto": "2026-11-12"
+  "visto": "2026-12-30"
  },
  "cod:NBATT325102-BK2": {
   "sin": 1,
   "porVentas": 1,
-  "visto": "2026-11-12"
+  "visto": "2026-12-30"
  },
  "cod:0343-166N-NK-SZN": {
   "sin": 1,
@@ -27123,7 +27133,7 @@
  "cod:NBATT325102-BK3": {
   "sin": 1,
   "porVentas": 1,
-  "visto": "2026-11-12"
+  "visto": "2026-12-30"
  },
  "cod:NBATS325105-WH1": {
   "sin": 1,
@@ -28444,7 +28454,7 @@
  "cod:6005027-003": {
   "sin": 1,
   "porVentas": 1,
-  "visto": "2026-11-24"
+  "visto": "2026-12-30"
  },
  "cod:A37219-100": {
   "sin": 1,
@@ -28454,12 +28464,12 @@
  "cod:1382640-001": {
   "sin": 1,
   "porVentas": 1,
-  "visto": "2026-11-24"
+  "visto": "2026-12-30"
  },
  "cod:1354529-844": {
   "sin": 1,
   "porVentas": 1,
-  "visto": "2026-12-07"
+  "visto": "2026-12-30"
  },
  "cod:HZ243T05564-T100": {
   "sin": 1,
@@ -28609,7 +28619,7 @@
  "cod:HV6400-610": {
   "sin": 1,
   "porVentas": 1,
-  "visto": "2026-11-29"
+  "visto": "2026-12-30"
  },
  "cod:MLBHD526101-BL1": {
   "sin": 1,
@@ -28619,7 +28629,7 @@
  "cod:ASHTI-01BLACK": {
   "sin": 1,
   "porVentas": 1,
-  "visto": "2026-11-29"
+  "visto": "2026-12-30"
  },
  "cod:ASHTI-01BLUE": {
   "sin": 1,
@@ -29769,7 +29779,7 @@
  "cod:2642SL0011101": {
   "sin": 1,
   "porVentas": 1,
-  "visto": "2026-11-29"
+  "visto": "2026-12-30"
  },
  "cod:2642SL0003101": {
   "sin": 1,
@@ -29814,7 +29824,7 @@
  "cod:CHMASC26-004": {
   "sin": 1,
   "porVentas": 1,
-  "visto": "2026-11-29"
+  "visto": "2026-12-30"
  },
  "cod:MAFGC532ITA17": {
   "sin": 1,
@@ -32654,7 +32664,7 @@
  "cod:IH1098": {
   "sin": 1,
   "porVentas": 1,
-  "visto": "2026-12-01"
+  "visto": "2026-12-30"
  },
  "cod:JR1763": {
   "cota": 60,
@@ -35010,7 +35020,7 @@
  "cod:ASHFFA-784GREYME": {
   "sin": 1,
   "porVentas": 1,
-  "visto": "2026-12-07"
+  "visto": "2026-12-30"
  },
  "cod:FT202555": {
   "sin": 1,
@@ -35150,7 +35160,7 @@
  "cod:HZ262T60058-614": {
   "sin": 1,
   "porVentas": 1,
-  "visto": "2026-11-24"
+  "visto": "2026-12-30"
  },
  "cod:JR1121": {
   "cota": 48.99,
@@ -44433,8 +44443,8 @@
   "visto": "2026-12-28"
  },
  "cod:U204L86W": {
-  "cota": 64.91169590643275,
-  "visto": "2026-12-28"
+  "cota": 52.63099415204678,
+  "visto": "2026-12-30"
  },
  "cod:597-6005": {
   "sin": 1,
@@ -45120,6 +45130,494 @@
   "visto": "2026-12-30"
  },
  "cod:KH9635": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-30"
+ },
+ "cod:156991C": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-30"
+ },
+ "cod:IU2647-010": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-30"
+ },
+ "cod:IR0346-050": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-30"
+ },
+ "cod:JY17520-CCACARD": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-30"
+ },
+ "cod:IO9545-010": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-30"
+ },
+ "cod:SMJY4204-": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-30"
+ },
+ "cod:NBPTT526204-BK5": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-30"
+ },
+ "cod:NBPTT526204-BK3": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-30"
+ },
+ "cod:IM8385-013": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-30"
+ },
+ "cod:NBPTT526204-BK2": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-30"
+ },
+ "cod:IM8385-010": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-30"
+ },
+ "cod:IF0563-010": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-30"
+ },
+ "cod:IF0563-248": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-30"
+ },
+ "cod:IF0563-407": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-30"
+ },
+ "cod:IF1921-010": {
+  "cota": 58.47894736842105,
+  "visto": "2026-12-30"
+ },
+ "cod:NBATT626201-BK1": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-30"
+ },
+ "cod:IF1921-133": {
+  "cota": 51.71,
+  "visto": "2026-12-30"
+ },
+ "cod:IF1136-010": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-30"
+ },
+ "cod:IF3491-331": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-30"
+ },
+ "cod:NBATT626201-OW1": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-30"
+ },
+ "cod:03E1-11E9-LD-5VE": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-30"
+ },
+ "cod:03E1-156N-NME-": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-30"
+ },
+ "cod:03E1-022N-NK-5VE": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-30"
+ },
+ "cod:JY9792-CBUUNRD": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-30"
+ },
+ "cod:KD5569": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-30"
+ },
+ "cod:KS4787": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-30"
+ },
+ "cod:IM9548-010": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-30"
+ },
+ "cod:KS4786": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-30"
+ },
+ "cod:IF3541-657": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-30"
+ },
+ "cod:819352-100": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-30"
+ },
+ "cod:KS8211": {
+  "cota": 37.5,
+  "visto": "2026-12-30"
+ },
+ "cod:KS8205": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-30"
+ },
+ "cod:KE1379": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-30"
+ },
+ "cod:KS7510": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-30"
+ },
+ "cod:KW0125": {
+  "cota": 42.7,
+  "visto": "2026-12-30"
+ },
+ "cod:IF1125-303": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-30"
+ },
+ "cod:IF1125-009": {
+  "sin": 1,
+  "porVentas": 1,
+  "nValidas": 1,
+  "visto": "2026-12-30"
+ },
+ "cod:NBAJK525204-BK2": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-30"
+ },
+ "cod:HF5509-900": {
+  "cota": 93.56666666666666,
+  "visto": "2026-12-30"
+ },
+ "cod:HF3141-400": {
+  "cota": 58.47894736842105,
+  "visto": "2026-12-30"
+ },
+ "cod:KR7052": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-30"
+ },
+ "cod:KR7050": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-30"
+ },
+ "cod:NBASH626201-GY1": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-30"
+ },
+ "cod:NBASH626201-BK1": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-30"
+ },
+ "cod:NBPTT526103-YL1": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-30"
+ },
+ "cod:IF1963-010": {
+  "cota": 37.49,
+  "visto": "2026-12-30"
+ },
+ "cod:MLBSH626203-GY1": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-30"
+ },
+ "cod:MLBSH626203-BK1": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-30"
+ },
+ "cod:NBASH526204-BK2": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-30"
+ },
+ "cod:NBASH326102-BK1": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-30"
+ },
+ "cod:NBASH526204-BK5": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-30"
+ },
+ "cod:IQ6221-323": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-30"
+ },
+ "cod:NBASH526204-BK3": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-30"
+ },
+ "cod:IQ6221-229": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-30"
+ },
+ "cod:IM5500-010": {
+  "sin": 1,
+  "porVentas": 1,
+  "nValidas": 1,
+  "visto": "2026-12-30"
+ },
+ "cod:DV0788-001": {
+  "usd": 99,
+  "n": 4,
+  "ventas": 102,
+  "url": "https://www.ebay.com/itm/126374007543?_skw=nike+DV0788-001&hash=item1d6c7a52f7:g:OyoAAeSw8HprEx4U",
+  "usdVendido": 100,
+  "usdPublicado": 99,
+  "topePub": 0.25,
+  "nValidas": 42,
+  "cota": 99,
+  "visto": "2026-12-30"
+ },
+ "cod:01NA-4EW-LD-RWV": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-30"
+ },
+ "cod:KZ4126": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-30"
+ },
+ "cod:01NA-00A-LD-RWV": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-30"
+ },
+ "cod:01NA-00A-NK-RWV": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-30"
+ },
+ "cod:DX7902-527": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-30"
+ },
+ "cod:01NA-44B-NK-RWV": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-30"
+ },
+ "cod:KR7234": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-30"
+ },
+ "cod:NBASH626102-GY1": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-30"
+ },
+ "cod:NBAJK525204-BK1": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-30"
+ },
+ "cod:IW6374-010": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-30"
+ },
+ "cod:IU7398-010": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-30"
+ },
+ "cod:IW6374-334": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-30"
+ },
+ "cod:SMSHGS20017-": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-30"
+ },
+ "cod:IN8708": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-30"
+ },
+ "cod:KJ8337": {
+  "sin": 1,
+  "porVentas": 1,
+  "nValidas": 1,
+  "visto": "2026-12-30"
+ },
+ "cod:ASHYW-022-PINK": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-30"
+ },
+ "cod:ASHYW-022-MALVA": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-30"
+ },
+ "cod:FA-S03AZUL": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-30"
+ },
+ "cod:AMFIT-54NEGRO": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-30"
+ },
+ "cod:FA-S03NEGRO": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-30"
+ },
+ "cod:NBPTT526203-BL2": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-30"
+ },
+ "cod:NBPTT326201-BK1": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-30"
+ },
+ "cod:NBPTT526203-BK2": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-30"
+ },
+ "cod:NBASH326201-BK2": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-30"
+ },
+ "cod:NBASH626304-BK1": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-30"
+ },
+ "cod:KS6283": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-30"
+ },
+ "cod:NBPTT326201-NV1": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-30"
+ },
+ "cod:NBPTT526203-BK3": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-30"
+ },
+ "cod:64666GRIS": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-30"
+ },
+ "cod:KB5968": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-30"
+ },
+ "cod:KB5971": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-30"
+ },
+ "cod:IN1159": {
+  "cota": 18.97,
+  "visto": "2026-12-30"
+ },
+ "cod:KD3875": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-30"
+ },
+ "cod:JF3503": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-30"
+ },
+ "cod:HZ252T05103-990": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-30"
+ },
+ "cod:KE8210": {
+  "sin": 1,
+  "porVentas": 1,
+  "nValidas": 1,
+  "visto": "2026-12-30"
+ },
+ "cod:NBASH526203-BK3": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-30"
+ },
+ "cod:HJ4055-010": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-30"
+ },
+ "cod:JC5699": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-30"
+ },
+ "cod:IF1448-010": {
+  "sin": 1,
+  "porVentas": 1,
+  "visto": "2026-12-30"
+ },
+ "cod:JI7574": {
   "sin": 1,
   "porVentas": 1,
   "visto": "2026-12-30"

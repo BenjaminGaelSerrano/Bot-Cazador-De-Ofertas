@@ -267,10 +267,10 @@
   "visto": "2026-11-03"
  },
  "ean:3351500020409": {
-  "usd": 39.99,
-  "n": 13,
+  "usd": 40.74,
+  "n": 14,
   "url": "https://www.ebay.com/itm/307320413248?hash=item478db95c40:g:M5kAAeSwWq1rFJum",
-  "visto": "2026-12-14"
+  "visto": "2027-01-01"
  },
  "ean:3351500016617": {
   "usd": 45.2,
@@ -279,10 +279,10 @@
   "visto": "2026-12-14"
  },
  "ean:3351500020416": {
-  "usd": 59,
-  "n": 13,
+  "usd": 59.5,
+  "n": 11,
   "url": "https://www.ebay.com/itm/134458917794?hash=item1f4e6043a2:g:0QMAAOSw3a9j9AyZ",
-  "visto": "2026-12-14"
+  "visto": "2027-01-01"
  },
  "ean:8011003838066": {
   "usd": 45.89,
@@ -765,10 +765,10 @@
   "visto": "2026-11-15"
  },
  "ean:3614273872287": {
-  "usd": 57.99,
+  "usd": 57.49,
   "n": 7,
-  "url": "https://www.ebay.com/itm/147687396441?hash=item2262dad459:g:NvQAAeSwwQ9rDOaa",
-  "visto": "2026-12-14"
+  "url": "https://www.ebay.com/itm/227621048651?hash=item34ff45914b:g:QrcAAeSwtLBrDTNe",
+  "visto": "2027-01-01"
  },
  "ean:3616301273110": {
   "sin": 1,
@@ -46065,6 +46065,12 @@
  },
  "ean:3616305187574": {
   "sin": 1,
+  "visto": "2027-01-01"
+ },
+ "ean:3614229823806": {
+  "usd": 42.99,
+  "n": 13,
+  "url": "https://www.ebay.com/itm/325056393894?hash=item4baedef2a6:g:H1oAAeSwIEBq7llS",
   "visto": "2027-01-01"
  }
 }
